@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+  postgres:
+    container_name: postgres_container
+    image: postgres:16
+    restart: always
+    environment:
+      - POSTGRES_PASSWORD=sudipta1234
+      - POSTGRES_USER=sudipta
+      - POSTGRES_DB=uptimer
+    ports:
+      - 40002:5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

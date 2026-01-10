@@ -1,0 +1,51 @@
+{
+  "name": "gql-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "start": "pm2 start ./build/index.js",
+    "dev": "nodemon -r tsconfig-paths/register index.ts",
+    "dev1": "node --trace-uncaught --loader ts-node/esm index.ts",
+    "build": "tsc --project tsconfig.json && tsc-alias -p tsconfig.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sudipta-DS/gql-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sudipta-DS/gql-typescript/issues"
+  },
+  "homepage": "https://github.com/sudipta-DS/gql-typescript#readme",
+  "dependencies": {
+    "@apollo/server": "^5.2.0",
+    "@as-integrations/express4": "^1.1.2",
+    "@graphql-tools/merge": "^9.1.7",
+    "@graphql-tools/schema": "^10.0.31",
+    "bcryptjs": "^3.0.3",
+    "cookie-session": "^2.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1",
+    "express-async-errors": "^3.1.1",
+    "graphql": "^16.12.0",
+    "nodemon": "^3.1.11",
+    "sequelize": "^6.37.7",
+    "typescript": "^5.9.3",
+    "typescript-transform-paths": "^3.5.6",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/cookie-session": "^2.0.49",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.5",
+    "ts-node": "^10.9.2",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0"
+  }
+}
